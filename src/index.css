@@ -1,0 +1,41 @@
+
+
+:root {
+  /* Core Background and Theme */
+  --bg-primary: #1A0F3D;      /* Deepest Purple/Black */
+  --bg-secondary: #1C0C4C;    /* Lighter Purple/Section Background */
+  --purple-primary: #9B59B6;  /* Main Purple Accent */
+  --purple-accent: #C39BD3;   /* Lighter Purple for highlights/glow */
+  --text-default: #F0F0F0;    /* White/Light Text */
+  
+  /* Mode and Battle Colors */
+  --color-rookie: #39FF14;      /* Neon Green */
+  --color-elite: #00FFFF;       /* Cyan Blue */
+  --color-legendary: #FF073A;   /* Neon Red */
+  --color-hacker-card: #E74C3C; 
+  --color-player-card: #3498DB; 
+  
+  /* Feedback */
+  --color-success: #2ECC71;   
+  --color-error: #E74C3C;     
+
+  --radius-md: 8px;
+  --font-pixel: 'Press Start 2P', cursive;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-default);
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-pixel); 
+  font-size: 14px; 
+  text-transform: uppercase;
+  
+  /* Aesthetic: Subtle grid background texture for depth */
+  background-image: repeating-linear-gradient(0deg, rgba(155, 89, 182, 0.05), rgba(155, 89, 182, 0.05) 1px, transparent 1px, transparent 10px);
+  background-size: 100% 100%;
+}
+
+* { box-sizing: border-box; }
+a { color: var(--purple-accent); text-decoration: none; }
